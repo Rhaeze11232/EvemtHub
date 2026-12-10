@@ -1,0 +1,161 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+    --primary: #2457a7;
+    --dark: #14233e;
+    --light: #f4f6fa;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: white;
+    color: #273244;
+}
+
+/* Navbar */
+.navbar {
+    background: var(--dark);
+    padding: 16px 0;
+}
+
+.navbar-brand {
+    font-size: 25px;
+    letter-spacing: -1px;
+}
+
+.nav-link {
+    margin-left: 15px;
+}
+
+/* Hero */
+.hero-section {
+    background: var(--light);
+    padding: 90px 0;
+}
+
+.hero-section h1 {
+    font-size: clamp(40px, 6vw, 65px);
+    font-weight: 700;
+    color: var(--dark);
+    letter-spacing: -2px;
+}
+
+.hero-section .small {
+    color: var(--primary);
+    letter-spacing: 2px;
+}
+
+.hero-text {
+    color: #697586;
+    max-width: 550px;
+    line-height: 1.8;
+    margin: 20px 0 30px;
+}
+
+/* Events */
+.events-section {
+    padding: 75px 0;
+}
+
+.section-label {
+    color: var(--primary);
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.events-section h2,
+.about-section h2 {
+    font-weight: 700;
+    color: var(--dark);
+}
+
+.event-card {
+    border: 1px solid #e6eaf0;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.event-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(20, 35, 62, 0.12);
+}
+
+.event-card img {
+    height: 210px;
+    object-fit: cover;
+}
+
+.event-card .card-body {
+    padding: 22px;
+}
+
+.event-category {
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.event-info {
+    color: #697586;
+    margin-bottom: 5px;
+}
+
+.btn-primary {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+/* About */
+.about-section {
+    background: var(--light);
+    padding: 65px 20px;
+}
+
+.about-section p {
+    max-width: 650px;
+    margin: 15px auto 0;
+    line-height: 1.8;
+    color: #697586;
+}
+
+/* Footer */
+footer {
+    background: var(--dark);
+    color: white;
+    padding: 40px 0;
+}
+
+footer p {
+    color: #c4cede;
+    margin-top: 10px;
+}
+
+/* Challenge: Contact page */
+.contact-section {
+    padding: 70px 0;
+}
+
+.contact-card {
+    border: 1px solid #e6eaf0;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(20, 35, 62, 0.06);
+}
+
+@media (max-width: 576px) {
+    .hero-section {
+        padding: 60px 0;
+    }
+
+    .events-section {
+        padding: 50px 0;
+    }
+
+    .contact-card {
+        padding: 20px;
+    }
+}
